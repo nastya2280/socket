@@ -1,0 +1,26 @@
+nastya@nastya-VirtualBox:~/socket/lab02_tcp_echo_reusable$ python3 server.py
+server is listening
+new client accepted ('127.0.0.1', 58734)
+received Привет
+received Как дела?
+received exit
+client left, waiting for next
+new client accepted ('127.0.0.1', 52412)
+received Hi
+received My name is Nastya
+received exit
+client left, waiting for next
+
+
+nastya@nastya-VirtualBox:~/socket/lab02_tcp_echo_reusable$ python3 client.py
+message (exit to quit): Привет
+echo Привет
+message (exit to quit): Как дела?
+echo Как дела?
+message (exit to quit): exit
+nastya@nastya-VirtualBox:~/socket/lab02_tcp_echo_reusable$ python3 client.py
+message (exit to quit): Hi
+echo Hi
+message (exit to quit): My name is Nastya
+echo My name is Nastya
+message (exit to quit): exit

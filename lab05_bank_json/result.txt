@@ -1,0 +1,11 @@
+nastya@nastya-VirtualBox:~/socket/lab05_bank_json$ python3 server.py
+Bank server on port 9092
+client ('127.0.0.1', 38936)
+
+
+nastya@nastya-VirtualBox:~/socket/lab05_bank_json$ python3 client.py
+Action (balance / deposit / withdraw): balance
+Balance: 0
+nastya@nastya-VirtualBox:~/socket/lab05_bank_json$ python3 client.py
+Action (balance / deposit / withdraw): deposit
+Amount: 10
